@@ -3,7 +3,7 @@
 
 `[Hestia]` -> **`[Wafter]`** -> {`[Kon]`, ...}
 
-> Phiên bản hiện tại v0.0.1
+> Phiên bản hiện tại là v1.0.0-beta
 ## Mục đích
 Trong 1 kỳ thi nói chung, có thể hiểu rằng Wafter là người nhận bài thi, dọc phách, gửi bài thi tới giám khảo và ghép phách. Dưới góc nhìn của cấu trúc các hệ thống hỗ trợ kỳ thi Tin học phổ biến hiện nay, Wafter có thể hiểu là Admin, người sẽ setup hệ thống nhận và chấm bài trước kỳ thi, phân phối và giám sát bài thi trong khi kỳ thi diễn ra. Do vậy, vai trò của người điều khiển lớp thứ 2 này, là vô cùng quan trọng.
 ## Sử dụng
