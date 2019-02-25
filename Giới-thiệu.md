@@ -7,3 +7,5 @@ Về mặt kĩ thuật, Wafter là:
 - Nơi quản lý CSDL, kon, ...
 - Nơi nhận request của frontend (Hestia) thông qua Web API
 - Nơi phân tán khả năng xử lý bài thi qua các Microservices chấm bài (Kon)
+- Nơi trả dữ liệu từ database về cho Hestia và hiển thị kết quả
+
