@@ -4,7 +4,7 @@ Truy vấn bảng điểm kỳ thi
 * Giới hạn cho phép: Người dùng đăng nhập
 ### Query
 Không có
-### Nội dung:
+### Nội dung
 
 | Tên                 | Mô tả                                                                               | Kiểu dữ liẹu            |
 | ------------------- | ----------------------------------------------------------------------------------- | ----------------------- |
@@ -15,8 +15,7 @@ Không có
 | result.#problem.pri | Số điểm đạt được (trong hình thức OI) hoặc penalty của baì đó (trong hình thức ACM) | `number`                |
 | result.#problem.sec     | Trạng thái bài làm (trong hình thức OI) hoặc số lần nộp (trong hình thức ACM)       | `number` hoặc `string` |
 
-
-### Ví dụ:
+### Ví dụ
 ```
 [
     {
@@ -40,4 +39,4 @@ Không có
         }
     }
 ]
-``
+```
