@@ -1,6 +1,6 @@
 # `/` Method POST
 Đăng nhập
-* Giới hạn cho phép: người dùng đăng nhập
+* Giới hạn cho phép: mọi người
 ### Query
 Không có
 ### Nội dung
