@@ -5,4 +5,4 @@
     * /api
        
        * [/info](https://github.com/vnma0/wafter/wiki/-info)
-       * [/score](https://github.com/vnma0/wafter/wiki/-score)
+       * [/score](https://github.com/vnma0/wafter/wiki/score)
