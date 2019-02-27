@@ -6,3 +6,4 @@
        
        * [/info](https://github.com/vnma0/wafter/wiki/info)
        * [/score](https://github.com/vnma0/wafter/wiki/score)
+       * [/subs](https://github.com/vnma0/wafter/wiki/subs/)
