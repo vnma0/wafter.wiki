@@ -4,7 +4,7 @@ Truy vấn thông tin kỳ thi
 * Giới hạn cho phép: Mọi người
 ### Query
 Không có
-### Nội dung:
+### Nội dung
 
 | Tên            | Mô tả                            | Kiểu dữ liệu |
 | -------------- | -------------------------------- | ------------ |
