@@ -15,7 +15,7 @@ Không có
 | probList       | Danh sách mã bài                 | `array`      |
 | allowedCodeExt | Danh sách các đuôi file cho phép | `array`      |
 
-### Ví dụ:
+### Ví dụ
 ```
 {
     "name": "Kỳ thi thử",
