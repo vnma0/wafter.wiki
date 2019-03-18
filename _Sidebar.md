@@ -1,4 +1,4 @@
-* [Home](https://github.com/vnma0/wafter/wiki)
+* [Tổng quan](https://github.com/vnma0/wafter/wiki)
 * [Hướng dẫn sử dụng]
 * [/api](https://github.com/vnma0/wafter/wiki/T%E1%BB%95ng-quan-v%E1%BB%81-API)
    * [/info](https://github.com/vnma0/wafter/wiki/info)
