@@ -37,11 +37,11 @@ MIT (c) Vườn Ươm A0
 
 Bản quyền (c) 2018 Vườn Ươm A0
 
-Quyền hạn được chính thức cấp, mà không có bất kỳ ràng buộc, cho bất kỳ cá nhân hoặc tổ chức có được bản sao của phần mềm này và các tài liệu liên quan (sẽ được gọi chung từ đây là "Phần mềm"), có quyền tác động không ràng buộc tới Phần mềm, bao gồm nhưng không giới hạn quyền được sử dung, sao chép, thay đổi, sát nhập, phát hành, phân phối, đăng ký giấy phép phụ, và/hoặc bán các bản sao của Phần mềm, và cho phép các cá nhân hoặc tổ chức khác được cấp quyền hạn làm như vậy, dựa theo những điều kiện cụ thể sau:
+Quyền hạn được chính thức cấp, mà không có bất kỳ ràng buộc, cho bất kỳ cá nhân hoặc tổ chức có được bản sao của phần mềm này và các tài liệu liên quan (sẽ được gọi chung từ đây là "Phần mềm"), có quyền tác động không ràng buộc tới Phần mềm, trong đó bao gồm nhưng không giới hạn quyền được sử dụng, sao chép, thay đổi, sát nhập, phát hành, phân phối, đăng ký giấy phép phụ, và/hoặc bán các bản sao của Phần mềm, và cho phép các cá nhân hoặc tổ chức khác được cấp quyền hạn làm như vậy, dựa theo những điều kiện cụ thể sau:
 
 Điều khoản về bản quyền trên và quyền hành này sẽ phải được đính kèm trong tất cả các bản sao hoặc các phần quan trọng của Phần mềm.
 
-PHẦN MỀM ĐƯỢC PHÁT HÀNH NGUYÊN VẸN, MÀ KHÔNG CÓ BẤT KỲ SỰ ĐẢM BẢO DƯỚI BẤT KỲ HÌNH THỨC NÀO, DIỄN TẢ HOẶC HÀM Ý, BAO GỒM NHƯNG KHÔNG GIỚI HẠN TỚI SỰ ĐẢM BẢO VỀ KHẢ NĂNG THƯƠNG MẠI HOẶC LỢI ÍCH TỪ MỘT MỤC ĐÍCH CỤ THỂ VÀ KHÔNG VI PHẠM. TRONG BẤT KỲ HOÀN CẢNH NÀO, CÁC TÁC GIẢ VÀ CÁC CÁ NHÂN HOẶC TỔ CHỨC NẮM GIỮ BẢN QUYỀN SẼ KHÔNG CHỊU TRÁCH NHIỆM VỀ BẤT KỲ CÁO BUỘC, THIỆT HẠI HOẶC CÁC NGHĨA VỤ NÀO, DÙ TRONG TRƯỜNG HỢP VI PHẠM ĐIỀU KHOẢN HỢP ĐỒNG, VI PHẠM PHÁP LÝ HOẶC CÁC HÌNH THỨC VI PHẠM KHÁC PHÁT SINH TỪ VIỆC CÓ HOẶC KHÔNG CÓ SỰ LIÊN QUAN VỚI PHẦN MỀM HOẶC VIỆC SỬ DỤNG PHẦN MỀM VỚI BẤT KỲ MỤC ĐÍCH NÀO.
+PHẦN MỀM ĐƯỢC PHÁT HÀNH NGUYÊN VẸN, MÀ KHÔNG CÓ BẤT KỲ SỰ ĐẢM BẢO DƯỚI BẤT KỲ HÌNH THỨC NÀO, DIỄN TẢ HOẶC HÀM Ý, TRONG ĐÓ BAO GỒM NHƯNG KHÔNG GIỚI HẠN TỚI SỰ ĐẢM BẢO VỀ KHẢ NĂNG THƯƠNG MẠI HOẶC LỢI ÍCH TỪ MỘT MỤC ĐÍCH CỤ THỂ VÀ KHÔNG VI PHẠM. TRONG BẤT KỲ HOÀN CẢNH NÀO, CÁC TÁC GIẢ VÀ CÁC CÁ NHÂN HOẶC TỔ CHỨC NẮM GIỮ BẢN QUYỀN SẼ KHÔNG CHỊU TRÁCH NHIỆM VỀ BẤT KỲ CÁO BUỘC, THIỆT HẠI HOẶC CÁC NGHĨA VỤ NÀO, DÙ TRONG TRƯỜNG HỢP VI PHẠM ĐIỀU KHOẢN HỢP ĐỒNG, VI PHẠM PHÁP LÝ HOẶC CÁC HÌNH THỨC VI PHẠM KHÁC PHÁT SINH TỪ VIỆC CÓ HOẶC KHÔNG CÓ SỰ LIÊN QUAN VỚI PHẦN MỀM HOẶC VIỆC SỬ DỤNG PHẦN MỀM VỚI BẤT KỲ MỤC ĐÍCH NÀO.
 
 Copyrights (c) 2018 Vườn Ươm A0
 
