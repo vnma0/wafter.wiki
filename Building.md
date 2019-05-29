@@ -54,4 +54,4 @@ Sau khi chạy, đầu ra sẽ có 1 kết quả. Giả sử trên Windows, chú
 
 Các nền tảng khác, trên nguyên lí, sẽ hoạt động tương tự hoặc gần tương tự.
 
-Nếu phát hiện lỗi hay có ý kiêns đóng góp, bạn có thể thoải mái tạo issue mới hoặc đóng góp PR.
+Nếu phát hiện lỗi hay có ý kiến đóng góp, bạn có thể thoải mái tạo issue mới hoặc đóng góp PR.
