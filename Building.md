@@ -4,7 +4,12 @@
 ## Building
 
 ### Wafter
-Clone source code tại https://github.com/vnma0/wafter
+Clone source code tại https://github.com/vnma0/wafter & cài đặt dependency
+
+```
+git clone https://github.com/vnma0/wafter.git
+npm install
+```
 
 ### Hestia
 Để thiết đặt Front-end, có 3 cách để bạn thực hiện:
