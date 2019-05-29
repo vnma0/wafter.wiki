@@ -42,7 +42,7 @@ Sau khi chạy, đầu ra sẽ có 2 kết quả
 - `dist/index.js`: Tệp mã nguồn được compile bằng `ncc`, chưa qua minify
 - `dist/index.min.js`: Tệp mã nguồn sau khi được áp biến môi trường (environment variables) bằng `loose-envify` và được minify bằng `terser`
 
-> Lưu ý, trong trường hợp có phần Front-end, ncc sẽ copy toàn bộ `public/` vào folder `dist/`
+> Lưu ý, trong trường hợp có phần Front-end, `ncc` sẽ copy toàn bộ `public/` vào folder `dist/`
 
 ### Tệp thực thi (Executable)
 Để build dưới dạng một tệp thực thi, khởi chạy:
@@ -54,4 +54,4 @@ Sau khi chạy, đầu ra sẽ có 1 kết quả. Giả sử trên Windows, chú
 
 Các nền tảng khác, trên nguyên lí, sẽ hoạt động tương tự hoặc gần tương tự.
 
-Nếu phát hiện lỗi, compile error, ... bạn có thể thoải mái tạo issue mới hoặc đóng góp PR.
+Nếu phát hiện lỗi hay có ý kiêns đóng góp, bạn có thể thoải mái tạo issue mới hoặc đóng góp PR.
