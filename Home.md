@@ -10,8 +10,6 @@ Master [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4
 - Phiên bản hiện tại: 1.12
 - Phiên bản xem trước: 1.15.0.41
 
-> _Giải thích: `[Phiên bản].[Số build]`_
-
 > **Cảnh báo: Wafter vẫn đang trong giai đoạn thử nghiệm, chưa được kiểm định đầy đủ để sử dụng trong các kì thi thật.**
 
 ## Mục đích
