@@ -7,7 +7,8 @@ Master [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4
 
 `[Hestia]` -> **`[Wafter]`** -> {`[Kon]`, ...}
 
-> Phiên bản hiện tại: 1.10
+- Phiên bản hiện tại: 1.12
+- Phiên bản xem trước: 1.15.0.41
 
 > _Giải thích: `[Phiên bản].[Số build]`_
 
