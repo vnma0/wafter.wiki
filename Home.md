@@ -31,6 +31,8 @@ Bạn có thể tải trực tiếp toàn bộ mã nguồn được phát hành 
 2.  `npm install` để tải về thư viện cần thiết để chạy
 3.  `npm start` để khởi chạy
 
+Về hướng dẫn build, xem tại [Building](https://github.com/vnma0/wafter/wiki/Building)
+
 ### Dành cho người dùng
 Bạn có thể tải trực tiếp bản chương trình thực thi được nén dưới dạng file `.zip` tại [đây](https://github.com/vnma0/wafter/releases).
 
