@@ -7,8 +7,8 @@ Master [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4
 
 `[Hestia]` -> **`[Wafter]`** -> {`[Kon]`, ...}
 
-- Phiên bản hiện tại: 1.12
-- Phiên bản xem trước: 1.15.0.55
+- Phiên bản hiện tại: 1.15.0.75
+- Phiên bản xem trước: 1.20.0.100
 
 > **Cảnh báo: Wafter vẫn đang trong giai đoạn thử nghiệm, chưa được kiểm định đầy đủ để sử dụng trong các kì thi thật.**
 
@@ -25,6 +25,13 @@ Về mặt kĩ thuật, Wafter là:
 - Nơi trả dữ liệu từ database về cho Hestia và hiển thị kết quả
 
 ## Cài đặt
+
+> Chú ý: Wafter đang cố gắng tương thích với phiên bản Themis mới nhất (1.9). Tất cả những phiên bản cũ hơn 
+không được đảm bảo hoạt động.
+
+### Dành cho người dùng
+Bạn có thể tải trực tiếp bản chương trình thực thi được nén dưới dạng file `.zip` tại [đây](https://github.com/vnma0/wafter/releases).
+
 ### Dành cho nhà phát triển phần mềm
 Bạn có thể tải trực tiếp toàn bộ mã nguồn được phát hành kèm cùng từng phiên bản chương trình thực thi tại [đây](https://github.com/vnma0/wafter/releases). Ngoài ra, bạn có thể clone reposity này, qua 3 bước sau:
 1.  `git clone` repo này
@@ -33,8 +40,6 @@ Bạn có thể tải trực tiếp toàn bộ mã nguồn được phát hành 
 
 Về hướng dẫn build, xem tại [Building](https://github.com/vnma0/wafter/wiki/Building)
 
-### Dành cho người dùng
-Bạn có thể tải trực tiếp bản chương trình thực thi được nén dưới dạng file `.zip` tại [đây](https://github.com/vnma0/wafter/releases).
 
 ## Hướng dẫn sử dụng (dành cho người dùng)
 Chi tiết hướng dẫn sử dụng có thể tìm thấy tại [đây].
