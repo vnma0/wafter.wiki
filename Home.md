@@ -1,5 +1,5 @@
 ## Giới thiệu
-**Wafter** là lớp thứ hai của MIRAI - một hệ thống nhận, chấm và trả bài trong thời gian thực.
+**Wafter** là lớp thứ hai của MIRAI - một hệ thống nhận, phân công chấm và trả bài trong thời gian thực.
 
 All branches [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4pn8w?svg=true)](https://ci.appveyor.com/project/dungwinux/wafter)
 
