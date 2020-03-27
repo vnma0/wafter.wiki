@@ -8,7 +8,7 @@ Master [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4
 `[Hestia]` -> **`[Wafter]`** -> {`[Kon]`, ...}
 
 - Phiên bản hiện tại: 1.15.0.75
-- Phiên bản xem trước: 1.20.0.100
+- Phiên bản xem trước: 1.20.0.125
 
 > **Cảnh báo: Wafter vẫn đang trong giai đoạn thử nghiệm, chưa được kiểm định đầy đủ để sử dụng trong các kì thi thật.**
 
