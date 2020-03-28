@@ -1,14 +1,12 @@
 ## Giới thiệu
 **Wafter** là lớp thứ hai của MIRAI - một hệ thống nhận, phân công chấm và trả bài trong thời gian thực.
 
-All branches [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4pn8w?svg=true)](https://ci.appveyor.com/project/dungwinux/wafter)
-
-Master [![Build status](https://ci.appveyor.com/api/projects/status/r3lnwyolawx4pn8w/branch/master?svg=true)](https://ci.appveyor.com/project/dungwinux/wafter/branch/master)
+![Node.js CI](https://github.com/vnma0/wafter/workflows/Node.js%20CI/badge.svg)
 
 `[Hestia]` -> **`[Wafter]`** -> {`[Kon]`, ...}
 
 - Phiên bản hiện tại: 1.15.0.75
-- Phiên bản xem trước: 1.20.0.125
+- Phiên bản xem trước: 1.20
 
 > **Cảnh báo: Wafter vẫn đang trong giai đoạn thử nghiệm, chưa được kiểm định đầy đủ để sử dụng trong các kì thi thật.**
 
