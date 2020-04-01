@@ -1,6 +1,6 @@
 # `GET /api/users`
 Chuyển hướng tới người dùng hiện tại (chuyển tới `/:userid` với `userid` là ID người dùng hiện tại)
-# `GET /api/users/:userid` Method GET
+# `GET /api/users/:userid`
 Truy cập dữ liệu người dùng có ID là `userid`
 * Giới hạn cho phép: Người dùng đăng nhập
 ### Query
