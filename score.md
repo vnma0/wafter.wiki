@@ -1,4 +1,4 @@
-# `/` Method: GET
+# `GET /api/score`
 ### Mục đích
 Truy vấn bảng điểm kỳ thi
 * Giới hạn cho phép: Người dùng đăng nhập
