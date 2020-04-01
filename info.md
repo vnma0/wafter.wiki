@@ -1,4 +1,4 @@
-# `GET /`
+# `GET /info`
 ### Mục đích
 Truy vấn thông tin kỳ thi
 * Giới hạn cho phép: Mọi người
