@@ -1,7 +1,8 @@
 * [Home](https://github.com/vnma0/wafter/wiki)
 * [Building](https://github.com/vnma0/wafter/wiki/Building)
 * [KonClient](https://github.com/vnma0/wafter/wiki/KonClient)
-* [Hướng dẫn sử dụng]
+* [Frontend](https://github.com/vnma0/wafter/wiki/Frontend)
+* Hướng dẫn sử dụng (TBA)
 * [/api](https://github.com/vnma0/wafter/wiki/T%E1%BB%95ng-quan-v%E1%BB%81-API)
    * [/info](https://github.com/vnma0/wafter/wiki/info)
    * [/login](http://github.com/vnma0/wafter/wiki/login)
