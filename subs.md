@@ -1,4 +1,4 @@
-# `/` Method: GET
+# `GET /api/subs`
 ### Mục đích
 Truy vấn bài nộp
 * Giới hạn cho phép: Người dùng đăng nhập
@@ -19,10 +19,11 @@ Truy vấn bài nộp
 | data.user_id  | Mã thí sinh nộp bài                               | `string`             |
 | data.prob_id  | Mã bài nộp                                        | `string`             |
 | data.score    | Điểm số                                           | `number` hoăc `null` |
-| data.tpen     | Số phút nọp bài, tính từ thời điểm bắt đầu kỳ thi | `number`             |
+| data.tpen     | Số phút nộp bài, tính từ thời điểm bắt đầu kỳ thi | `number`             |
 | data.tests    | Kết quả các test                                  | `array`              |
 | data._id      | Mã bài làm                                        | `string`             |
 | data.username | Tên thí sinh nộp bài                              | `string`             |
+| data.msg      | Thông tin từ compiler                             | `String`             |
 | page          | Thứ tự trang chứa kết quả bài làm (đếm từ 0)      | `number`             |
 | size          | Số bài làm được truy vấn trong một trang          | `number`             |
 | count         | Số thứ tự bài làm được truy vấn                   | `number`             |
@@ -41,7 +42,8 @@ Truy vấn bài nộp
             "tpen": 299,
             "tests": null,
             "_id": "zOazIf53HR9Jv9zV",
-            "username": "cot"
+            "username": "cot",
+			"msg": null
         }
     ],
     "page": 0,
@@ -49,7 +51,7 @@ Truy vấn bài nộp
     "count": 570
 }
 ```
-# `/:id` Method GET
+# `GET /api/subs/:id`
 Truy vấn bài nộp cụ thể
 * Giới hạn cho phép: *chỉ* thí sinh nộp bài
 ### Query
@@ -66,6 +68,7 @@ Không có
 | tpen     | Số phút nọp bài, tính từ thời điểm bắt đầu kỳ thi | `number`             |
 | tests    | Kết quả các test                                  | `array`              |
 | _id      | Mã bài làm                                        | `string`             |
+| msg      | Thông tin từ compiler                             | `String`             |
 
 ### Ví dụ
 ```
@@ -81,7 +84,7 @@ Không có
             "_id": "zOazIf53HR9Jv9zV"
         }
 ```
-# `/` Method POST
+# `POST /api/subs`
 Gửi bài tới máy chủ
 * Giới hạn cho phép: Thí sinh nộp bài
 ### Query
