@@ -1,5 +1,5 @@
 ## Yêu cầu:
-- Node.js: tối thiểu v10
+- Node.js: tối thiểu v10, khuyên dùng v12
 
 ## Building
 
@@ -14,10 +14,10 @@ npm install
 ### Hestia
 Để thiết đặt Front-end, có 3 cách để bạn thực hiện:
 
-#### 1. Chạy script `hestia.ps1`
-- Trực tiếp (trong Powershell/Powershell Core)
+#### Cách 1. Chạy script `hestia.ps1`/`hestia.sh`
+- bash
 ```
-PS > ./hestia.ps1
+PS > source ./hestia.sh
 ```
 
 - Gọi Powershell
@@ -25,13 +25,13 @@ PS > ./hestia.ps1
 > powershell hestia.ps1
 ```
 
-- Gọi Powershell Core (_Chưa được kiểm chứng_)
+- Gọi Powershell Core
 ```
 $ pwsh hestia.ps1
 ```
 
-#### 2. Tải về release của hestia trên mục [release](https://github.com/vnma0/hestia/releases) của vnma0/hestia và gỉải nén ra folder `public/` ở root của repo này
-#### 3. Clone repo [vnma0/hestia](https://github.com/vnma0/hestia), tiến hành build bằng cách chạy `npm run build` rồi copy thư mục `build/`
+#### Cách 2. Tải về release của hestia trên mục [release](https://github.com/vnma0/hestia/releases) của vnma0/hestia và gỉải nén ra folder `public/` ở root của repo này
+#### Cách 3. Clone repo [vnma0/hestia](https://github.com/vnma0/hestia), tiến hành build bằng cách chạy `npm run build` rồi copy thư mục `build/`
 
 ### JavaScript
 Để build dưới dạng một file JS, thực thi câu lệnh sau:
@@ -39,8 +39,8 @@ $ pwsh hestia.ps1
 npm run build
 ```
 Sau khi chạy, đầu ra sẽ có 2 kết quả
-- `dist/index.js`: Tệp mã nguồn được compile bằng `ncc`, chưa qua minify
-- `dist/index.min.js`: Tệp mã nguồn sau khi được áp biến môi trường (environment variables) bằng `loose-envify` và được minify bằng `terser`
+- `build/index.js`: Tệp mã nguồn được compile bằng `ncc`, chưa qua minify
+- `build/index.min.js`: Tệp mã nguồn sau khi được áp biến môi trường (environment variables) bằng `loose-envify` và được minify bằng `terser`
 
 > Lưu ý, trong trường hợp có phần Front-end, `ncc` sẽ copy toàn bộ `public/` vào folder `dist/`
 
@@ -51,6 +51,13 @@ npm run pkg
 ```
 Sau khi chạy, đầu ra sẽ có 1 kết quả. Giả sử trên Windows, chúng ta sẽ có:
 - `dist/wafter.exe`: Tệp thực thi, được build bởi `nexe`
+
+> Chú ý: Xây dựng tệp thực thi hiện tại chỉ khả thi trên Windows, Linux, macOS.
+
+> Chú ý 2: Khi xây dựng, có thể sẽ có lỗi như sau: 
+> `Error: https://github.com/nexe/nexe/releases/download/v3.0.0/windows-x64-13.12.0 is not available, create it using the --build flag`
+> Lúc này, bạn cần gõ lệnh như sau: `npm run pkg -- --target 12.15.0`
+> _(Bạn có thể thay 12.15.0 bằng phiên bản tồn tại có trên https://github.com/nexe/nexe/releases/tag/v3.0.0
 
 Các nền tảng khác, trên nguyên lí, sẽ hoạt động tương tự hoặc gần tương tự.
 
