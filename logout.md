@@ -1,4 +1,4 @@
-# `/` Method GET
+# `GET /api/logout`
 Đăng xuất
 * Giới hạn cho phép: người dùng đăng nhập
 ### Query
