@@ -1,4 +1,4 @@
-# `/` Method: GET
+# `GET /`
 ### Mục đích
 Truy vấn thông tin kỳ thi
 * Giới hạn cho phép: Mọi người
