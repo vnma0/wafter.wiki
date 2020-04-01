@@ -40,7 +40,7 @@ npm run build
 ```
 Sau khi chạy, đầu ra sẽ có 2 kết quả
 - `build/index.js`: Tệp mã nguồn được compile bằng `ncc`, chưa qua minify
-- `build/index.min.js`: Tệp mã nguồn sau khi được áp biến môi trường (environment variables) bằng `loose-envify` và được minify bằng `terser`
+- `build/wafter.js`: Tệp mã nguồn sau khi được áp biến môi trường (environment variables) bằng `loose-envify` và được minify bằng `terser`
 
 > Lưu ý, trong trường hợp có phần Front-end, `ncc` sẽ copy toàn bộ `public/` vào folder `dist/`
 
