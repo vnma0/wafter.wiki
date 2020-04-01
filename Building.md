@@ -57,7 +57,7 @@ Sau khi chạy, đầu ra sẽ có 1 kết quả. Giả sử trên Windows, chú
 > Chú ý 2: Khi xây dựng, có thể sẽ có lỗi như sau: 
 > `Error: https://github.com/nexe/nexe/releases/download/v3.0.0/windows-x64-13.12.0 is not available, create it using the --build flag`
 > Lúc này, bạn cần gõ lệnh như sau: `npm run pkg -- --target 12.15.0`
-> _(Bạn có thể thay 12.15.0 bằng phiên bản tồn tại có trên https://github.com/nexe/nexe/releases/tag/v3.0.0
+> _(Bạn có thể thay 12.15.0 bằng phiên bản tồn tại có trên https://github.com/nexe/nexe/releases/tag/v3.0.0)_
 
 Các nền tảng khác, trên nguyên lí, sẽ hoạt động tương tự hoặc gần tương tự.
 
