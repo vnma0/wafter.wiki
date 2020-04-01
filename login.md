@@ -1,4 +1,4 @@
-# `/` Method POST
+# `POST /api/login`
 Đăng nhập
 * Giới hạn cho phép: mọi người
 ### Query
